@@ -1,0 +1,24 @@
+# Original game data: never commit anything from the user's disc
+orig/*
+!orig/GC/
+orig/GC/*
+!orig/GC/.gitkeep
+
+# Extracted / generated game data
+extracted/
+build/
+*.vpk
+*.velf
+*.self
+*.elf
+
+# Your own pictures for the app (README.md)
+art/
+
+# Tools downloaded at setup time
+tools/bin/
+
+# External reference sources (not ours to redistribute)
+tools/ext/
+
+__pycache__/
