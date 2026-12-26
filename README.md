@@ -92,8 +92,6 @@ the card; keep a copy of that folder if you value them.
 
 Races run at full speed at about 25 to 35 pictures a second, measured on one Vita at `1.25`.
 Not every track, car and story chapter has been played through yet.
-Playing from an ISO has only been tested on a PC so far; the extracted folders (see the end of
-this page) are what has been played on the Vita.
 
 ## If something goes wrong
 
