@@ -114,9 +114,5 @@ Not every track, car and story chapter has been played through yet.
 | `docs/` | How the game and each part of the port work |
 | `orig/`, `extracted/`, `build/` | Your disc and everything made from it; never committed |
 
-Without pictures of your own the app has a plain icon. To use yours, put all four of these in
-`art/out/` before making the app: `icon0.png` (128x128), `bg.png` (840x500) and `startup.png`
-(280x158) as 8-bit palette PNGs, and `boot.rgba` (960x544, raw RGBA, top row first).
-
 An extracted disc works too, in place of the ISO: its `sys` and `files` folders in
 `ux0:data/rre/`.
